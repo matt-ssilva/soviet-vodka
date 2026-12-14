@@ -21,7 +21,9 @@ mod history;
 mod install;
 pub use history::previous_releases;
 
-pub const REPO: &str = "skuza-oss/vodka";
+/// soviet-vodka publishes its own Ivy Bridge builds: upstream VODKA's need
+/// AVX2, so the launcher must never install one of them over this fork.
+pub const REPO: &str = "matt-ssilva/soviet-vodka";
 
 /// Read the release stamp without executing the configured runtime.
 pub(crate) fn installed_build_id(path: &Path) -> Option<String> {
@@ -58,9 +60,15 @@ impl Source {
 
     fn api(self) -> &'static str {
         match self {
-            Source::GitHub => "https://api.github.com/repos/skuza-oss/vodka/releases",
+            Source::GitHub => "https://api.github.com/repos/matt-ssilva/soviet-vodka/releases",
             Source::Mirror => "https://git.gtahub.st/api/v1/repos/skuza/vodka/releases",
         }
+    }
+
+    /// Upstream's mirror serves upstream's x86-64-v3 builds, which an Ivy
+    /// Bridge CPU cannot run, so soviet-vodka never asks it.
+    pub(crate) fn enabled(self) -> bool {
+        self == Source::GitHub
     }
 
     fn page(self) -> String {

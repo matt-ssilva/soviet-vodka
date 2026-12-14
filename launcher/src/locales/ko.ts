@@ -295,6 +295,7 @@ export default {
   "GPU crash details": "GPU 오류 세부 정보",
   "Save extra details in launcher.log after a GPU crash. May reduce performance.": "GPU 오류 발생 시 launcher.log에 추가 정보를 기록합니다. 성능이 저하될 수 있습니다.",
   "This build needs an x86-64-v3 CPU. Unavailable features: {0}.": "이 버전에는 x86-64-v3 CPU가 필요합니다. 사용할 수 없는 기능은 {0}입니다.",
+  "This build needs an Intel Ivy Bridge class CPU (AVX). Unavailable features: {0}.": "이 버전에는 Intel Ivy Bridge급(AVX) CPU가 필요합니다. 사용할 수 없는 기능은 {0}입니다.",
   "Missing shader-replace folder next to vodka.exe. Extract the full vodka-win64.zip archive (including shader-replace) into one folder.": "vodka.exe와 같은 위치에 shader-replace 폴더가 없습니다. shader-replace 폴더를 포함한 vodka-win64.zip의 전체 내용을 한 폴더에 압축 해제하세요.",
   "Another launcher operation is in progress": "런처에서 다른 작업이 진행 중입니다",
   "Stop the current operation before importing saves.": "세이브를 가져오기 전에 현재 작업을 중지하세요.",

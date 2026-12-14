@@ -35,6 +35,7 @@ pub(super) fn response_text(response: reqwest::blocking::Response, limit: u64) -
 }
 
 fn fetch<T: DeserializeOwned>(source: Source, suffix: &str) -> Result<T> {
+    ensure!(source.enabled(), "{} is not used by soviet-vodka", source.name());
     let client = http_client(Duration::from_secs(20))?;
     let mut request = client.get(format!("{}{suffix}", source.api()));
     if source == Source::GitHub {

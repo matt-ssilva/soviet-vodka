@@ -292,6 +292,7 @@ export default {
   "GPU crash details": "Détails des plantages du GPU",
   "Save extra details in launcher.log after a GPU crash. May reduce performance.": "Enregistre plus de détails dans launcher.log en cas de plantage du GPU. Peut réduire les performances.",
   "This build needs an x86-64-v3 CPU. Unavailable features: {0}.": "Cette version nécessite un processeur x86-64-v3. Fonctions indisponibles : {0}.",
+  "This build needs an Intel Ivy Bridge class CPU (AVX). Unavailable features: {0}.": "Cette version nécessite un processeur de classe Intel Ivy Bridge (AVX). Fonctions indisponibles : {0}.",
   "Missing shader-replace folder next to vodka.exe. Extract the full vodka-win64.zip archive (including shader-replace) into one folder.": "Le dossier shader-replace est introuvable à côté de vodka.exe. Extrayez toute l’archive vodka-win64.zip, y compris shader-replace, dans un seul dossier.",
   "Another launcher operation is in progress": "Une autre opération est en cours dans le lanceur",
   "Stop the current operation before importing saves.": "Arrêtez l’opération en cours avant d’importer des sauvegardes.",

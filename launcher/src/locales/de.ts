@@ -293,6 +293,7 @@ export default {
   "GPU crash details": "Details zu GPU-Abstürzen",
   "Save extra details in launcher.log after a GPU crash. May reduce performance.": "Speichert bei einem GPU-Absturz mehr Details in launcher.log. Kann die Leistung reduzieren.",
   "This build needs an x86-64-v3 CPU. Unavailable features: {0}.": "Diese Version benötigt eine x86-64-v3-CPU. Nicht verfügbare Funktionen: {0}.",
+  "This build needs an Intel Ivy Bridge class CPU (AVX). Unavailable features: {0}.": "Diese Version benötigt eine CPU der Intel-Ivy-Bridge-Klasse (AVX). Nicht verfügbare Funktionen: {0}.",
   "The cache folder does not exist yet. Prepare shaders first.": "Der Cache-Ordner existiert noch nicht. Bereite zuerst die Shader vor.",
   "The driver's shader heap is raised for vodka.exe (fewer 0x887A0005 device resets).": "Der Treiber reserviert für vodka.exe mehr Shader-Speicher. Dadurch kommt es seltener zu GPU-Resets mit dem Fehler 0x887A0005.",
   "Missing shader-replace folder next to vodka.exe. Extract the full vodka-win64.zip archive (including shader-replace) into one folder.": "Im Ordner von vodka.exe fehlt der Ordner shader-replace. Entpacke das gesamte Archiv vodka-win64.zip einschließlich shader-replace in einen einzigen Ordner.",

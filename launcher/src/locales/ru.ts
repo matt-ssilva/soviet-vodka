@@ -291,6 +291,7 @@ export default {
   "GPU crash details": "Подробности сбоев видеокарты",
   "Save extra details in launcher.log after a GPU crash. May reduce performance.": "Сохраняет сведения о сбое видеокарты в launcher.log. Может снизить производительность.",
   "This build needs an x86-64-v3 CPU. Unavailable features: {0}.": "Для этой версии нужен процессор x86-64-v3. Недоступные функции: {0}.",
+  "This build needs an Intel Ivy Bridge class CPU (AVX). Unavailable features: {0}.": "Для этой версии нужен процессор класса Intel Ivy Bridge (AVX). Недоступные функции: {0}.",
   "Another launcher operation is in progress": "В лаунчере уже выполняется другая операция",
   "Stop the current operation before importing saves.": "Перед импортом сохранений остановите текущую операцию.",
   "Choose a save folder separate from the current VODKA saves.": "Выберите папку сохранений, отдельную от текущей папки сохранений VODKA.",

@@ -182,8 +182,8 @@ preflight() {
     local dxil
     layout
     [[ $(uname -m) == x86_64 ]] || die 'The portable build requires x86-64 Linux.'
-    if [[ -r /proc/cpuinfo ]] && ! grep -qw avx2 /proc/cpuinfo; then
-        die 'The portable build requires an x86-64-v3 processor with AVX2.'
+    if [[ -r /proc/cpuinfo ]] && ! { grep -qw avx /proc/cpuinfo && grep -qw f16c /proc/cpuinfo; }; then
+        die 'The portable build requires an Intel Ivy Bridge class processor (AVX and F16C).'
     fi
     for dxil in "$shaders"/*.dxil; do
         [[ -f $dxil && -s $dxil ]] || die "Missing or empty compiled shaders in $shaders. Extract the full ZIP."

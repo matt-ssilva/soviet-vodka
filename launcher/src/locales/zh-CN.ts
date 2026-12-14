@@ -294,6 +294,7 @@ export default {
   "GPU crash details": "GPU 崩溃详情",
   "Save extra details in launcher.log after a GPU crash. May reduce performance.": "GPU 崩溃时将更多信息保存到 launcher.log。可能会降低性能。",
   "This build needs an x86-64-v3 CPU. Unavailable features: {0}.": "此版本需要支持 x86-64-v3 的处理器。不可用的功能：{0}。",
+  "This build needs an Intel Ivy Bridge class CPU (AVX). Unavailable features: {0}.": "此版本需要 Intel Ivy Bridge 级别（AVX）的处理器。不可用的功能：{0}。",
   "Missing shader-replace folder next to vodka.exe. Extract the full vodka-win64.zip archive (including shader-replace) into one folder.": "vodka.exe 所在目录中缺少 shader-replace 文件夹。请将 vodka-win64.zip 的全部内容（包括 shader-replace）解压到同一个文件夹中。",
   "Another launcher operation is in progress": "启动器正在执行其他操作",
   "Stop the current operation before importing saves.": "请先停止当前操作，再导入存档。",

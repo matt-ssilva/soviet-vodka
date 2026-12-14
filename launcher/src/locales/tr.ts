@@ -293,6 +293,7 @@ export default {
   "GPU crash details": "GPU çökme ayrıntıları",
   "Save extra details in launcher.log after a GPU crash. May reduce performance.": "GPU çökerse launcher.log dosyasına ek bilgi kaydeder. Performansı düşürebilir.",
   "This build needs an x86-64-v3 CPU. Unavailable features: {0}.": "Bu sürüm için x86-64-v3 işlemci gerekir. Kullanılamayan özellikler: {0}.",
+  "This build needs an Intel Ivy Bridge class CPU (AVX). Unavailable features: {0}.": "Bu sürüm için Intel Ivy Bridge sınıfı (AVX) bir işlemci gerekir. Kullanılamayan özellikler: {0}.",
   "The cache folder does not exist yet. Prepare shaders first.": "Önbellek klasörü henüz yok. Önce gölgelendiricileri hazırlayın.",
   "The driver's shader heap is raised for vodka.exe (fewer 0x887A0005 device resets).": "Sürücü, vodka.exe için shader belleğini artırdı. Böylece 0x887A0005 hatası nedeniyle aygıtın sıfırlanma sıklığı azalır.",
   "Missing shader-replace folder next to vodka.exe. Extract the full vodka-win64.zip archive (including shader-replace) into one folder.": "vodka.exe ile aynı dizinde shader-replace klasörü eksik. vodka-win64.zip arşivinin tamamını shader-replace klasörüyle birlikte tek bir klasöre çıkarın.",

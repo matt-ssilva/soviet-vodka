@@ -35,6 +35,7 @@ if [[ ${1:-} == --check-deps ]]; then
     exit 0
 fi
 
-export RUSTFLAGS=${RUSTFLAGS:--C target-cpu=x86-64-v3}
+# soviet-vodka targets Intel Ivy Bridge (Core i7-3770): AVX, no AVX2/FMA/BMI.
+export RUSTFLAGS=${RUSTFLAGS:--C target-cpu=ivybridge}
 cargo xwin build --locked --release --target "$target" -p larp
 printf 'Built %s/%s/release/vodka.exe and target/shader-replace/\n' "${CARGO_TARGET_DIR:-target}" "$target"

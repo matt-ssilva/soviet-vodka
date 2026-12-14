@@ -266,6 +266,19 @@ fn main() -> Result<()> {
         target_feature = "cmpxchg16b",
     ))]
     std::hint::black_box("VODKA-CPU:x86-64-v3;");
+    // soviet-vodka: the release baseline is Intel Ivy Bridge (Core i7-3770):
+    // AVX, F16C and SSE4.2 but no AVX2, FMA, BMI, LZCNT or MOVBE. The launcher
+    // reads this marker to name the CPU features a build cannot do without.
+    #[cfg(all(
+        target_arch = "x86_64",
+        target_feature = "avx",
+        target_feature = "f16c",
+        target_feature = "popcnt",
+        target_feature = "sse4.2",
+        target_feature = "cmpxchg16b",
+        not(target_feature = "avx2"),
+    ))]
+    std::hint::black_box("VODKA-CPU:ivybridge;");
     // Logs the whole marker so link-time optimisation cannot drop its text.
     tracing::info!(build = std::hint::black_box(BUILD_ID), "vodka build");
     larp_tracy::thread_name("larp-main");
