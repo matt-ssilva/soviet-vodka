@@ -16,9 +16,9 @@ id=$(build_id "$exe")
 # The binaries' commit must hold the same sources as HEAD (docs and this script aside).
 commit=${id%%-*}
 git cat-file -e "$commit^{commit}" 2>/dev/null || { echo "Build ID $id names no commit here." >&2; exit 1; }
-git diff --quiet "$commit" HEAD -- . ':(exclude)docs' ':(exclude)*.md' ':(exclude)scripts/package-soviet.sh' ||
+git diff --quiet "$commit" HEAD -- . ':(exclude)docs' ':(exclude)*.md' ':(exclude)scripts/package-soviet.sh' ':(exclude)scripts/ivy-audit.py' ||
     { echo "Sources changed since $commit, the commit of build $id: rebuild." >&2; exit 1; }
-git diff --quiet HEAD -- . ':(exclude)docs' ':(exclude)*.md' ':(exclude)scripts/package-soviet.sh' ||
+git diff --quiet HEAD -- . ':(exclude)docs' ':(exclude)*.md' ':(exclude)scripts/package-soviet.sh' ':(exclude)scripts/ivy-audit.py' ||
     { echo 'Uncommitted source changes: commit and rebuild.' >&2; exit 1; }
 grep -aq 'VODKA-CPU:ivybridge;' "$exe" || { echo "$exe is not an Ivy Bridge build." >&2; exit 1; }
 if grep -aq 'VODKA-CPU:x86-64-v3;' "$exe"; then echo "$exe is an x86-64-v3 build." >&2; exit 1; fi

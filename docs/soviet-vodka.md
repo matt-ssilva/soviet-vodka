@@ -64,6 +64,8 @@ cargo xwin build --locked --release --target x86_64-pc-windows-msvc -p larp
 (cd launcher/src-tauri && RUSTFLAGS= cargo xwin build --locked --release --target x86_64-pc-windows-msvc)
 ```
 
+Depois, `scripts/package-soviet.sh VODKA_EXE LAUNCHER_EXE` monta `dist/vodka-win64.zip` no mesmo formato do release oficial. `scripts/ivy-audit.py vodka.exe` desmonta o executável e lista, por função, toda instrução que o Ivy Bridge não executa. Na build `eac1983b6bd9` elas aparecem só em 28 funções com checagem de CPU em tempo de execução (blake3, libdeflate, memchr, zlib-rs, opus e o caminho AVX2 do fast-bcpack), e não há nenhuma instrução BMI, LZCNT ou MOVBE.
+
 O `-D_ALLOW_COMPILER_AND_STL_VERSION_MISMATCH` é necessário porque a STL do MSVC que o cargo-xwin baixa pede clang 19. No Windows, `scripts/build-release.ps1` continua funcionando e já usa `target-cpu=ivybridge`.
 
 ## Créditos
